@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-11-29T15:23:35.890Z",
+    "updatedAt": "2026-11-30T18:55:13.830Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2266.6,
+            "hours": 2268.1,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -3405,9 +3405,17 @@
             "hours": 0.7,
             "recentlyPlayed": false
         },
+        "shape of dreams": {
+            "hours": 0.2,
+            "recentlyPlayed": true
+        },
         "sword of the sea": {
             "hours": 1.6,
             "recentlyPlayed": false
+        },
+        "sonic racing: crossworlds": {
+            "hours": 0.8,
+            "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
             "hours": 0,
@@ -3471,7 +3479,7 @@
         },
         "speedrunners 2: king of speed": {
             "hours": 57.1,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "grand theft auto v enhanced": {
             "hours": 0,
@@ -3500,6 +3508,10 @@
         "super battle golf": {
             "hours": 28.2,
             "recentlyPlayed": false
+        },
+        "bombanana!": {
+            "hours": 0,
+            "recentlyPlayed": false
         }
     },
     "games": [
@@ -3508,8 +3520,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "“终身测试计划”现已升级，您可以为您自己或您的好友设计合作谜题！",
-            "RemainingDescription": "“终身测试计划”现已升级，您可以为您自己或您的好友设计合作谜题！",
+            "FirstSentence": "The &quot;Perpetual Testing Initiative&quot; has been expanded to allow you to d...",
+            "RemainingDescription": "The &quot;Perpetual Testing Initiative&quot; has been expanded to allow you to design co-op puzzles for you and your friends!",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg",
             "Link": "https://store.steampowered.com/app/620/",
             "Hours": 14.6,
@@ -3603,7 +3615,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2266.6,
+            "Hours": 2268.1,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3872,8 +3884,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncove...",
-            "RemainingDescription": "Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncover secrets, unlock new technologies and protect your crown versus waves of Greed monsters that come at night. Kingdom is a solo or co-op micro-strategy and tower defense game set in an atmospheric pixel world.",
+            "FirstSentence": "Sammle Münzen, baue Verteidigungsanlagen und hol dir dein gefallenes Königreich...",
+            "RemainingDescription": "Sammle Münzen, baue Verteidigungsanlagen und hol dir dein gefallenes Königreich zurück. Enthülle Geheimnisse, schalte neue Technologien frei und beschütze deine Krone vor habgierigen Monstern. Kingdom vereint Solo- oder Koop-Mikrostrategie und Tower Defense in einer atmosphärischen Pixelwelt.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/701160/header.jpg",
             "Link": "https://store.steampowered.com/app/701160/",
             "Hours": 21.8,
@@ -3885,8 +3897,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "狂拽跑酷和传统音游结合的世界 ★★★ —— 《 Muse Dash 》!!",
-            "RemainingDescription": "狂拽跑酷和传统音游结合的世界 ★★★ —— 《 Muse Dash 》!!",
+            "FirstSentence": "Paradise of parkour &amp; rhythm game ★★★ — Muse Dash!!",
+            "RemainingDescription": "Paradise of parkour &amp; rhythm game ★★★ — Muse Dash!!",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/774171/header.jpg",
             "Link": "https://store.steampowered.com/app/774171/",
             "Hours": 11.4,
@@ -4241,7 +4253,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/3183760/header.jpg",
             "Link": "https://store.steampowered.com/app/3183760/",
             "Hours": 57.1,
-            "RecentlyPlayed": true,
+            "RecentlyPlayed": false,
             "SteamAutoAdded": true
         },
         {

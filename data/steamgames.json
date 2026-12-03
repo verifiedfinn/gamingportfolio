@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-02T01:56:07.451Z",
+    "updatedAt": "2026-12-03T06:52:05.609Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -91,7 +91,7 @@
         },
         "counter-strike 2": {
             "hours": 3845.3,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "peggle deluxe": {
             "hours": 5,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2271.8,
+            "hours": 2279.1,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -3187,7 +3187,7 @@
         },
         "palworld": {
             "hours": 83.9,
-            "recentlyPlayed": false
+            "recentlyPlayed": true
         },
         "lies of p": {
             "hours": 0,
@@ -3349,7 +3349,7 @@
             "hours": 0,
             "recentlyPlayed": false
         },
-        "cepheus protocol experimental branch": {
+        "cepheus protocol closed beta": {
             "hours": 0,
             "recentlyPlayed": false
         },
@@ -3406,7 +3406,7 @@
             "recentlyPlayed": false
         },
         "shape of dreams": {
-            "hours": 0.2,
+            "hours": 0.3,
             "recentlyPlayed": true
         },
         "sword of the sea": {
@@ -3414,7 +3414,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 1.8,
+            "hours": 2.8,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3538,7 +3538,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg",
             "Link": "https://store.steampowered.com/app/730/",
             "Hours": 3845.3,
-            "RecentlyPlayed": true,
+            "RecentlyPlayed": false,
             "SteamAutoAdded": true
         },
         {
@@ -3615,7 +3615,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2271.8,
+            "Hours": 2279.1,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3715,8 +3715,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "你继承了你爷爷在星露谷留下的老旧农场。带着爷爷留下的残旧工具和几枚硬币开始了你的新生活。你能适应这小镇上的生活并且将这个杂草丛生的老旧农场变成一个繁荣的家吗？",
-            "RemainingDescription": "你继承了你爷爷在星露谷留下的老旧农场。带着爷爷留下的残旧工具和几枚硬币开始了你的新生活。你能适应这小镇上的生活并且将这个杂草丛生的老旧农场变成一个繁荣的家吗？",
+            "FirstSentence": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with...",
+            "RemainingDescription": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home?",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg",
             "Link": "https://store.steampowered.com/app/413150/",
             "Hours": 55,
@@ -3832,8 +3832,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "《死亡细胞》是一款融合了Roguelite和银河恶魔城元素的平台动作游戏。你将在游戏中探索一个庞大而不断变化的城堡……当然，前提是你能在这款2D轻度魂系游戏中战...",
-            "RemainingDescription": "《死亡细胞》是一款融合了Roguelite和银河恶魔城元素的平台动作游戏。你将在游戏中探索一个庞大而不断变化的城堡……当然，前提是你能在这款2D轻度魂系游戏中战胜那些拦路的强敌们。别想着存档了——杀戮、死亡、反省，周而复始。",
+            "FirstSentence": "Dead Cells is a roguelite, metroidvania inspired, action-platformer. You'll expl...",
+            "RemainingDescription": "Dead Cells is a roguelite, metroidvania inspired, action-platformer. You'll explore a sprawling, ever-changing castle... assuming you’re able to fight your way past its keepers in 2D souls-lite combat. No checkpoints. Kill, die, learn, repeat.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/588650/header.jpg",
             "Link": "https://store.steampowered.com/app/588650/",
             "Hours": 43.8,
@@ -3988,8 +3988,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "《霍格沃茨之遗》是一款沉浸式开放世界动作角色扮演游戏。这回，你将在魔法世界中扮演“你自己”，亲手书写属于自己的传奇。",
-            "RemainingDescription": "《霍格沃茨之遗》是一款沉浸式开放世界动作角色扮演游戏。这回，你将在魔法世界中扮演“你自己”，亲手书写属于自己的传奇。",
+            "FirstSentence": "Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control...",
+            "RemainingDescription": "Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/990080/header.jpg",
             "Link": "https://store.steampowered.com/app/990080/",
             "Hours": 45.4,
@@ -4149,7 +4149,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/1623730/header.jpg",
             "Link": "https://store.steampowered.com/app/1623730/",
             "Hours": 83.9,
-            "RecentlyPlayed": false,
+            "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
         {

@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-03T06:52:05.609Z",
+    "updatedAt": "2026-12-04T14:37:28.852Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2279.1,
+            "hours": 2282.3,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -3187,7 +3187,7 @@
         },
         "palworld": {
             "hours": 83.9,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "lies of p": {
             "hours": 0,
@@ -3309,6 +3309,10 @@
             "hours": 4.2,
             "recentlyPlayed": false
         },
+        "lego® party!": {
+            "hours": 0.1,
+            "recentlyPlayed": true
+        },
         "octopath traveler ii": {
             "hours": 0.6,
             "recentlyPlayed": false
@@ -3406,7 +3410,7 @@
             "recentlyPlayed": false
         },
         "shape of dreams": {
-            "hours": 0.3,
+            "hours": 0.4,
             "recentlyPlayed": true
         },
         "sword of the sea": {
@@ -3414,7 +3418,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 2.8,
+            "hours": 5.2,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3479,7 +3483,7 @@
         },
         "speedrunners 2: king of speed": {
             "hours": 57.1,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "grand theft auto v enhanced": {
             "hours": 0,
@@ -3506,8 +3510,8 @@
             "recentlyPlayed": false
         },
         "super battle golf": {
-            "hours": 28.2,
-            "recentlyPlayed": false
+            "hours": 28.4,
+            "recentlyPlayed": true
         },
         "bombanana!": {
             "hours": 0,
@@ -3615,7 +3619,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2279.1,
+            "Hours": 2282.3,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -4149,7 +4153,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/1623730/header.jpg",
             "Link": "https://store.steampowered.com/app/1623730/",
             "Hours": 83.9,
-            "RecentlyPlayed": true,
+            "RecentlyPlayed": false,
             "SteamAutoAdded": true
         },
         {
@@ -4253,7 +4257,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/3183760/header.jpg",
             "Link": "https://store.steampowered.com/app/3183760/",
             "Hours": 57.1,
-            "RecentlyPlayed": true,
+            "RecentlyPlayed": false,
             "SteamAutoAdded": true
         },
         {
@@ -4278,8 +4282,8 @@
             "RemainingDescription": "An online 1-8 player golf game where everyone plays at the same time. Swing, shoot, sabotage, and finish first by any means necessary in a free-for-all rush to the hole.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/4069520/header.jpg",
             "Link": "https://store.steampowered.com/app/4069520/",
-            "Hours": 28.2,
-            "RecentlyPlayed": false,
+            "Hours": 28.4,
+            "RecentlyPlayed": true,
             "SteamAutoAdded": true
         }
     ]

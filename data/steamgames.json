@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-05T15:27:28.199Z",
+    "updatedAt": "2026-12-06T15:29:36.055Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2284.2,
+            "hours": 2284.6,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -667,7 +667,7 @@
         },
         "tabletop simulator": {
             "hours": 10.3,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "fault - milestone one": {
             "hours": 0,
@@ -1227,7 +1227,7 @@
         },
         "golf with your friends": {
             "hours": 18.5,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "aseprite": {
             "hours": 0,
@@ -1238,7 +1238,7 @@
             "recentlyPlayed": false
         },
         "wallpaper engine": {
-            "hours": 11.9,
+            "hours": 15.6,
             "recentlyPlayed": true
         },
         "z1 battle royale": {
@@ -3310,7 +3310,7 @@
             "recentlyPlayed": false
         },
         "lego® party!": {
-            "hours": 0.1,
+            "hours": 1,
             "recentlyPlayed": true
         },
         "octopath traveler ii": {
@@ -3483,7 +3483,7 @@
         },
         "speedrunners 2: king of speed": {
             "hours": 57.1,
-            "recentlyPlayed": false
+            "recentlyPlayed": true
         },
         "grand theft auto v enhanced": {
             "hours": 0,
@@ -3619,7 +3619,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2284.2,
+            "Hours": 2284.6,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3646,7 +3646,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/286160/header.jpg",
             "Link": "https://store.steampowered.com/app/286160/",
             "Hours": 10.3,
-            "RecentlyPlayed": true,
+            "RecentlyPlayed": false,
             "SteamAutoAdded": true
         },
         {
@@ -3737,7 +3737,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/431240/header.jpg",
             "Link": "https://store.steampowered.com/app/431240/",
             "Hours": 18.5,
-            "RecentlyPlayed": true,
+            "RecentlyPlayed": false,
             "SteamAutoAdded": true
         },
         {
@@ -3749,7 +3749,7 @@
             "RemainingDescription": "Use stunning live wallpapers on your desktop. Animate your own images to create new wallpapers or import videos/websites and share them on the Steam Workshop!",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/431960/header.jpg",
             "Link": "https://store.steampowered.com/app/431960/",
-            "Hours": 11.9,
+            "Hours": 15.6,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -4257,7 +4257,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/3183760/header.jpg",
             "Link": "https://store.steampowered.com/app/3183760/",
             "Hours": 57.1,
-            "RecentlyPlayed": false,
+            "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
         {

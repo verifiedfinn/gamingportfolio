@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-06T15:29:36.055Z",
+    "updatedAt": "2026-12-07T18:58:31.517Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2284.6,
+            "hours": 2284.9,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -2647,7 +2647,7 @@
         },
         "wingspan": {
             "hours": 116.7,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "ori and the will of the wisps": {
             "hours": 0,
@@ -3310,7 +3310,7 @@
             "recentlyPlayed": false
         },
         "lego® party!": {
-            "hours": 1,
+            "hours": 1.9,
             "recentlyPlayed": true
         },
         "octopath traveler ii": {
@@ -3418,7 +3418,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 5.9,
+            "hours": 7,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3619,7 +3619,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2284.6,
+            "Hours": 2284.9,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3992,8 +3992,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control...",
-            "RemainingDescription": "Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
+            "FirstSentence": "Hogwarts Legacy ist ein fesselndes Open-World Action-Rollenspiel. Jetzt kannst d...",
+            "RemainingDescription": "Hogwarts Legacy ist ein fesselndes Open-World Action-Rollenspiel. Jetzt kannst du die Kontrolle übernehmen und im Mittelpunkt deines eigenen Abenteuers in der Welt der Zauberei stehen.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/990080/header.jpg",
             "Link": "https://store.steampowered.com/app/990080/",
             "Hours": 45.4,
@@ -4023,7 +4023,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/1054490/header.jpg",
             "Link": "https://store.steampowered.com/app/1054490/",
             "Hours": 116.7,
-            "RecentlyPlayed": true,
+            "RecentlyPlayed": false,
             "SteamAutoAdded": true
         },
         {

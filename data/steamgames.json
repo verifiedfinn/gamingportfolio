@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-09T20:29:52.543Z",
+    "updatedAt": "2026-12-10T22:19:07.193Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2286,
+            "hours": 2286.1,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -3310,7 +3310,7 @@
             "recentlyPlayed": false
         },
         "lego® party!": {
-            "hours": 1.9,
+            "hours": 2.1,
             "recentlyPlayed": true
         },
         "octopath traveler ii": {
@@ -3350,10 +3350,6 @@
             "recentlyPlayed": false
         },
         "blasphemous 2": {
-            "hours": 0,
-            "recentlyPlayed": false
-        },
-        "cepheus protocol closed beta": {
             "hours": 0,
             "recentlyPlayed": false
         },
@@ -3418,7 +3414,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 9.7,
+            "hours": 11.2,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3537,8 +3533,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "For over two decades, Counter-Strike has offered an elite competitive experience...",
-            "RemainingDescription": "For over two decades, Counter-Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter-Strike 2.",
+            "FirstSentence": "二十多年来，在全球数百万玩家的共同铸就下，Counter-Strike 提供了精湛绝伦的竞技体验。而如今，CS 传奇的下一章即将揭开序幕，那就是 Counter...",
+            "RemainingDescription": "二十多年来，在全球数百万玩家的共同铸就下，Counter-Strike 提供了精湛绝伦的竞技体验。而如今，CS 传奇的下一章即将揭开序幕，那就是 Counter-Strike 2。",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg",
             "Link": "https://store.steampowered.com/app/730/",
             "Hours": 3845.3,
@@ -3602,8 +3598,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "The only aim in Rust is to survive. Everything wants you to die - the island’s w...",
-            "RemainingDescription": "The only aim in Rust is to survive. Everything wants you to die - the island’s wildlife, other inhabitants, the environment, and other survivors. Do whatever it takes to last another night.",
+            "FirstSentence": "In Rust geht es nur um eines: das blanke Überleben. Alles um dich herum will dei...",
+            "RemainingDescription": "In Rust geht es nur um eines: das blanke Überleben. Alles um dich herum will deinen Tod – die Tiere auf der Insel, sonstige Inselbewohner, die Umgebung und andere Überlebende. Tu alles, was nötig ist, um eine weitere Nacht durchzustehen.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252490/header.jpg",
             "Link": "https://store.steampowered.com/app/252490/",
             "Hours": 42.8,
@@ -3619,7 +3615,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2286,
+            "Hours": 2286.1,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3888,8 +3884,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncove...",
-            "RemainingDescription": "Gather coins, build defenses and reclaim your fallen Kingdom. Explore and uncover secrets, unlock new technologies and protect your crown versus waves of Greed monsters that come at night. Kingdom is a solo or co-op micro-strategy and tower defense game set in an atmospheric pixel world.",
+            "FirstSentence": "Amealha moedas, reforça as tuas defesas e reconquista o teu reino caído. Explora...",
+            "RemainingDescription": "Amealha moedas, reforça as tuas defesas e reconquista o teu reino caído. Explora, descobre segredos, desbloqueia novas tecnologias e protege a tua coroa contra vagas monstruosas de Greed. Kingdom é um jogo de estratégia e defesa de torres cooperativo num mundo pixelizado deslumbrante. ",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/701160/header.jpg",
             "Link": "https://store.steampowered.com/app/701160/",
             "Hours": 21.8,
@@ -3992,8 +3988,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control...",
-            "RemainingDescription": "Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
+            "FirstSentence": "Hogwarts Legacy ist ein fesselndes Open-World Action-Rollenspiel. Jetzt kannst d...",
+            "RemainingDescription": "Hogwarts Legacy ist ein fesselndes Open-World Action-Rollenspiel. Jetzt kannst du die Kontrolle übernehmen und im Mittelpunkt deines eigenen Abenteuers in der Welt der Zauberei stehen.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/990080/header.jpg",
             "Link": "https://store.steampowered.com/app/990080/",
             "Hours": 45.4,
@@ -4135,8 +4131,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Awaken as a Vampire. Hunt for blood in nearby settlements to regain your strengt...",
-            "RemainingDescription": "Awaken as a Vampire. Hunt for blood in nearby settlements to regain your strength and evade the scorching sun to survive. Raise your castle and thrive in an ever-changing, open world full of mystery. Gain allies online and conquer the land of the living.",
+            "FirstSentence": "Erwache als Vampir. Jage in nahegelegenen Siedlungen nach Blut, um deine Kräfte...",
+            "RemainingDescription": "Erwache als Vampir. Jage in nahegelegenen Siedlungen nach Blut, um deine Kräfte wiederzuerlangen, und meide die sengende Sonne, um zu überleben. Errichte dein Schloss und überlebe in einer sich ständig verändernden, offenen Welt voller Geheimnisse. Finde Verbündete und erobere das Land der Lebenden.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/1604030/header.jpg",
             "Link": "https://store.steampowered.com/app/1604030/",
             "Hours": 71.9,
@@ -4232,6 +4228,19 @@
             "Link": "https://store.steampowered.com/app/2379780/",
             "Hours": 132.8,
             "RecentlyPlayed": false,
+            "SteamAutoAdded": true
+        },
+        {
+            "Name": "Sonic Racing: CrossWorlds",
+            "Tags": [
+                "Steam"
+            ],
+            "FirstSentence": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp t...",
+            "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
+            "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
+            "Link": "https://store.steampowered.com/app/2486820/",
+            "Hours": 11.2,
+            "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
         {

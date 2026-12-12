@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-11T23:10:51.388Z",
+    "updatedAt": "2026-12-12T21:55:39.836Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -402,8 +402,8 @@
             "recentlyPlayed": false
         },
         "warframe": {
-            "hours": 1.3,
-            "recentlyPlayed": false
+            "hours": 2.7,
+            "recentlyPlayed": true
         },
         "killing floor 2": {
             "hours": 0,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2286.1,
+            "hours": 2286.8,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -3414,7 +3414,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 13.6,
+            "hours": 15,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3503,6 +3503,10 @@
         },
         "gamble with your friends": {
             "hours": 6.4,
+            "recentlyPlayed": false
+        },
+        "how to fish": {
+            "hours": 0,
             "recentlyPlayed": false
         },
         "super battle golf": {
@@ -3615,7 +3619,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2286.1,
+            "Hours": 2286.8,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3819,8 +3823,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Deep Rock Galactic — кооперативный шутер от первого лица для 1-4 игроков, в кото...",
-            "RemainingDescription": "Deep Rock Galactic — кооперативный шутер от первого лица для 1-4 игроков, в котором вас ждут крутые космические дворфы, полностью разрушаемое окружение, процедурно генерируемые системы пещер, а также бесконечные волны инопланетных чудовищ.",
+            "FirstSentence": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, pro...",
+            "RemainingDescription": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/548430/header.jpg",
             "Link": "https://store.steampowered.com/app/548430/",
             "Hours": 12.7,
@@ -4239,7 +4243,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 13.6,
+            "Hours": 15,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

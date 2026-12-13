@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-12T21:55:39.836Z",
+    "updatedAt": "2026-12-13T21:13:56.451Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -3414,7 +3414,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 15,
+            "hours": 19.1,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -4243,7 +4243,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 15,
+            "Hours": 19.1,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-13T21:13:56.451Z",
+    "updatedAt": "2026-12-15T01:16:47.327Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2286.8,
+            "hours": 2289.8,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -3414,7 +3414,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 19.1,
+            "hours": 19.3,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3619,7 +3619,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2286.8,
+            "Hours": 2289.8,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -4243,7 +4243,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 19.1,
+            "Hours": 19.3,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

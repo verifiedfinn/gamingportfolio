@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-16T16:58:43.390Z",
+    "updatedAt": "2026-12-17T12:46:00.382Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2291.6,
+            "hours": 2293.9,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -3310,7 +3310,7 @@
             "recentlyPlayed": false
         },
         "lego® party!": {
-            "hours": 2.1,
+            "hours": 3.2,
             "recentlyPlayed": true
         },
         "octopath traveler ii": {
@@ -3414,7 +3414,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 21.5,
+            "hours": 22.6,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3619,7 +3619,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2291.6,
+            "Hours": 2293.9,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3823,8 +3823,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Deep Rock Galactic è un FPS fantascientifico cooperativo per 1-4 giocatori con t...",
-            "RemainingDescription": "Deep Rock Galactic è un FPS fantascientifico cooperativo per 1-4 giocatori con tostissimi nani spaziali, ambienti distruttibili al 100%, grotte generate proceduralmente e orde infinite di mostri alieni.",
+            "FirstSentence": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, pro...",
+            "RemainingDescription": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/548430/header.jpg",
             "Link": "https://store.steampowered.com/app/548430/",
             "Hours": 12.7,
@@ -4243,7 +4243,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 21.5,
+            "Hours": 22.6,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

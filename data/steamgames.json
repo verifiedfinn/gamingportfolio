@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-17T12:46:00.382Z",
+    "updatedAt": "2026-12-18T12:24:45.971Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -3407,14 +3407,14 @@
         },
         "shape of dreams": {
             "hours": 0.4,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "sword of the sea": {
             "hours": 1.6,
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 22.6,
+            "hours": 23.8,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3511,7 +3511,7 @@
         },
         "super battle golf": {
             "hours": 28.4,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "bombanana!": {
             "hours": 0,
@@ -3849,8 +3849,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Escape a chaotic alien planet by fighting through hordes of frenzied monsters –...",
-            "RemainingDescription": "Escape a chaotic alien planet by fighting through hordes of frenzied monsters – with your friends, or on your own. Combine loot in surprising ways and master each character until you become the havoc you feared upon your first crash landing.",
+            "FirstSentence": "Выберитесь с хаотичной неизвестной планеты, отбиваясь от полчищ безумных монстро...",
+            "RemainingDescription": "Выберитесь с хаотичной неизвестной планеты, отбиваясь от полчищ безумных монстров в одиночку или с друзьями. Неожиданным образом сочетайте найденные предметы и постигайте все особенности персонажей, пока сами не станете разрушительной силой, вселяющей ужас в противников.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/632360/header.jpg",
             "Link": "https://store.steampowered.com/app/632360/",
             "Hours": 185.4,
@@ -4243,7 +4243,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 22.6,
+            "Hours": 23.8,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -4296,7 +4296,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/4069520/header.jpg",
             "Link": "https://store.steampowered.com/app/4069520/",
             "Hours": 28.4,
-            "RecentlyPlayed": true,
+            "RecentlyPlayed": false,
             "SteamAutoAdded": true
         }
     ]

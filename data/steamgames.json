@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-18T12:24:45.971Z",
+    "updatedAt": "2026-12-19T11:47:46.926Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2293.9,
+            "hours": 2294,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -1238,7 +1238,7 @@
             "recentlyPlayed": false
         },
         "wallpaper engine": {
-            "hours": 15.8,
+            "hours": 16.3,
             "recentlyPlayed": true
         },
         "z1 battle royale": {
@@ -2303,7 +2303,7 @@
         },
         "noita": {
             "hours": 45.6,
-            "recentlyPlayed": false
+            "recentlyPlayed": true
         },
         "xcom: chimera squad": {
             "hours": 0,
@@ -3183,7 +3183,7 @@
         },
         "core keeper": {
             "hours": 7.7,
-            "recentlyPlayed": false
+            "recentlyPlayed": true
         },
         "palworld": {
             "hours": 83.9,
@@ -3414,7 +3414,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 23.8,
+            "hours": 23.9,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3619,7 +3619,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2293.9,
+            "Hours": 2294,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3749,7 +3749,7 @@
             "RemainingDescription": "Use stunning live wallpapers on your desktop. Animate your own images to create new wallpapers or import videos/websites and share them on the Steam Workshop!",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/431960/header.jpg",
             "Link": "https://store.steampowered.com/app/431960/",
-            "Hours": 15.8,
+            "Hours": 16.3,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3849,8 +3849,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Выберитесь с хаотичной неизвестной планеты, отбиваясь от полчищ безумных монстро...",
-            "RemainingDescription": "Выберитесь с хаотичной неизвестной планеты, отбиваясь от полчищ безумных монстров в одиночку или с друзьями. Неожиданным образом сочетайте найденные предметы и постигайте все особенности персонажей, пока сами не станете разрушительной силой, вселяющей ужас в противников.",
+            "FirstSentence": "Escape a chaotic alien planet by fighting through hordes of frenzied monsters –...",
+            "RemainingDescription": "Escape a chaotic alien planet by fighting through hordes of frenzied monsters – with your friends, or on your own. Combine loot in surprising ways and master each character until you become the havoc you feared upon your first crash landing.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/632360/header.jpg",
             "Link": "https://store.steampowered.com/app/632360/",
             "Hours": 185.4,
@@ -3945,7 +3945,7 @@
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/881100/header.jpg",
             "Link": "https://store.steampowered.com/app/881100/",
             "Hours": 45.6,
-            "RecentlyPlayed": false,
+            "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
         {
@@ -4243,7 +4243,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 23.8,
+            "Hours": 23.9,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

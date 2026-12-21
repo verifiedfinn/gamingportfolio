@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-20T11:54:48.184Z",
+    "updatedAt": "2026-12-21T14:49:50.424Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -3414,7 +3414,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 27.4,
+            "hours": 28,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3436,6 +3436,10 @@
         "pico park 2": {
             "hours": 0,
             "recentlyPlayed": false
+        },
+        "path of exile 2": {
+            "hours": 2.9,
+            "recentlyPlayed": true
         },
         "nothing": {
             "hours": 0.2,
@@ -3537,8 +3541,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Более двух десятилетий Counter-Strike служит примером первоклассной соревновател...",
-            "RemainingDescription": "Более двух десятилетий Counter-Strike служит примером первоклассной соревновательной игры, путь развития которой определяют миллионы игроков со всего мира. Теперь пришло время нового этапа — Counter-Strike 2.",
+            "FirstSentence": "For over two decades, Counter-Strike has offered an elite competitive experience...",
+            "RemainingDescription": "For over two decades, Counter-Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter-Strike 2.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg",
             "Link": "https://store.steampowered.com/app/730/",
             "Hours": 3845.3,
@@ -3602,8 +3606,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "En Rust, el único propósito es sobrevivir. Todo lo que te rodea quiere liquidart...",
-            "RemainingDescription": "En Rust, el único propósito es sobrevivir. Todo lo que te rodea quiere liquidarte: la fauna de la isla, los demás habitantes, el entorno y otros supervivientes. Haz lo que sea para ver la luz de un nuevo día.",
+            "FirstSentence": "The only aim in Rust is to survive. Everything wants you to die - the island’s w...",
+            "RemainingDescription": "The only aim in Rust is to survive. Everything wants you to die - the island’s wildlife, other inhabitants, the environment, and other survivors. Do whatever it takes to last another night.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252490/header.jpg",
             "Link": "https://store.steampowered.com/app/252490/",
             "Hours": 42.8,
@@ -3823,8 +3827,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Deep Rock Galactic — кооперативный шутер от первого лица для 1-4 игроков, в кото...",
-            "RemainingDescription": "Deep Rock Galactic — кооперативный шутер от первого лица для 1-4 игроков, в котором вас ждут крутые космические дворфы, полностью разрушаемое окружение, процедурно генерируемые системы пещер, а также бесконечные волны инопланетных чудовищ.",
+            "FirstSentence": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, pro...",
+            "RemainingDescription": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/548430/header.jpg",
             "Link": "https://store.steampowered.com/app/548430/",
             "Hours": 12.7,
@@ -4031,8 +4035,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons...",
-            "RemainingDescription": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
+            "FirstSentence": "Gather your party, and return to the Forgotten Realms in a tale of fellowship an...",
+            "RemainingDescription": "Gather your party, and return to the Forgotten Realms in a tale of fellowship and betrayal, sacrifice and survival, and the lure of absolute power.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
             "Link": "https://store.steampowered.com/app/1086940/",
             "Hours": 102.7,
@@ -4243,7 +4247,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 27.4,
+            "Hours": 28,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

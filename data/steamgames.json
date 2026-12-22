@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-21T14:49:50.424Z",
+    "updatedAt": "2026-12-22T13:48:16.864Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2294.2,
+            "hours": 2294.4,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -902,6 +902,10 @@
             "recentlyPlayed": false
         },
         "turmoil": {
+            "hours": 0,
+            "recentlyPlayed": false
+        },
+        "astroneer": {
             "hours": 0,
             "recentlyPlayed": false
         },
@@ -2745,7 +2749,7 @@
             "hours": 0,
             "recentlyPlayed": false
         },
-        "mo:astray": {
+        "mo: astray": {
             "hours": 0,
             "recentlyPlayed": false
         },
@@ -3414,7 +3418,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 28,
+            "hours": 29.8,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3438,7 +3442,7 @@
             "recentlyPlayed": false
         },
         "path of exile 2": {
-            "hours": 2.9,
+            "hours": 3,
             "recentlyPlayed": true
         },
         "nothing": {
@@ -3472,6 +3476,10 @@
         "fate: reawakened": {
             "hours": 0.2,
             "recentlyPlayed": false
+        },
+        "voiceattack 2": {
+            "hours": 0,
+            "recentlyPlayed": true
         },
         "unplagued": {
             "hours": 0,
@@ -3623,7 +3631,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2294.2,
+            "Hours": 2294.4,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -4035,8 +4043,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Gather your party, and return to the Forgotten Realms in a tale of fellowship an...",
-            "RemainingDescription": "Gather your party, and return to the Forgotten Realms in a tale of fellowship and betrayal, sacrifice and survival, and the lure of absolute power.",
+            "FirstSentence": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons...",
+            "RemainingDescription": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
             "Link": "https://store.steampowered.com/app/1086940/",
             "Hours": 102.7,
@@ -4152,8 +4160,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Fight, farm, build and work alongside mysterious creatures called &quot;Pals&quo...",
-            "RemainingDescription": "Fight, farm, build and work alongside mysterious creatures called &quot;Pals&quot; in this completely new multiplayer, open world survival and crafting game!",
+            "FirstSentence": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです...",
+            "RemainingDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/1623730/header.jpg",
             "Link": "https://store.steampowered.com/app/1623730/",
             "Hours": 83.9,
@@ -4191,8 +4199,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "ARC Raiders is a multiplayer extraction adventure, set in a lethal future earth,...",
-            "RemainingDescription": "ARC Raiders is a multiplayer extraction adventure, set in a lethal future earth, ravaged by a mysterious mechanized threat known as ARC.",
+            "FirstSentence": "『ARC Raiders』は、ARC と呼ばれる謎の機械によって荒廃した、危険に満ちた未来の地球を舞台とするマルチプレイヤー・エクストラクションアドベンチャーで...",
+            "RemainingDescription": "『ARC Raiders』は、ARC と呼ばれる謎の機械によって荒廃した、危険に満ちた未来の地球を舞台とするマルチプレイヤー・エクストラクションアドベンチャーです。",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/1808500/header.jpg",
             "Link": "https://store.steampowered.com/app/1808500/",
             "Hours": 105.9,
@@ -4247,7 +4255,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 28,
+            "Hours": 29.8,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

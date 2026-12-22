@@ -19,8 +19,12 @@ $(document).ready(function () {
         if (steamData) {
             // Update hours + recently played for existing games
             const hoursMap = steamData.hoursMap || {};
+            // edit, 22 Dec: matched by name, or else by the Steam app number in the game's own link (Steam calls some games by another name)
+            const steamApp = g => (/\/app\/(\d+)/.exec(g.Link || "") || [])[1];
+            const steamByApp = new Map(steamData.games.map(g => [steamApp(g), { hours: g.Hours, recentlyPlayed: g.RecentlyPlayed }]));
+            const hisApps = new Set(gamesData.map(steamApp).filter(Boolean));
             gamesData = gamesData.map(game => {
-                const steam = hoursMap[game.Name.toLowerCase()];
+                const steam = hoursMap[game.Name.toLowerCase()] || (steamApp(game) && steamByApp.get(steamApp(game)));
                 if (steam) {
                     if (game.Hours === undefined) game.Hours = steam.hours;
                     game.RecentlyPlayed = steam.recentlyPlayed;
@@ -30,7 +34,7 @@ $(document).ready(function () {
 
             // Add Steam-only games not in gameinfo.json
             const existingNames = new Set(gamesData.map(g => g.Name.toLowerCase()));
-            const newGames = steamData.games.filter(g => !existingNames.has(g.Name.toLowerCase()));
+            const newGames = steamData.games.filter(g => !existingNames.has(g.Name.toLowerCase()) && !hisApps.has(steamApp(g)));
             gamesData = [...gamesData, ...newGames];
         }
 
@@ -148,7 +152,7 @@ $(document).ready(function () {
                 </div>
                 <div class="card-bottom">
                     <button class="button-link read-more-btn">Read More</button>
-                    <button class="favorite-btn ${favoriteClass}">❤️ Favorite</button>
+                    <button class="favorite-btn ${favoriteClass}"><span class="fav-heart" aria-hidden="true"></span>Favorite</button>
                 </div>
             </div>
         `;

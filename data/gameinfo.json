@@ -30,7 +30,7 @@
             "FirstSentence": "<em>Valheim</em> is a classic survival game based on Vikings",
             "RemainingDescription": "I played this game twice with my university buddy. The retro 3D style, music, and atmosphere create a phenomenal setting for embarking on adventures late into the night. A solid game with a great difficulty curve for solo and multiplayer alike!",
             "Image": "images/valheimpic.jpg",
-            "Link": "https://store.steampowered.com/app/1604030/V_Rising/"
+            "Link": "https://store.steampowered.com/app/892970/Valheim/"
         },
         {
             "Name": "Hollow Knight",
@@ -379,6 +379,7 @@
         {
             "Name": "Guild Wars 2",
             "Tags": ["MMORPG"],
+            "Hours": 5000,
             "FirstSentence": "The best mmorpg out there, my baby and my lover",
             "RemainingDescription": "Explore the vibrant world of Tyria in <em>Guild Wars 2</em>. A dynamic MMORPG with stunning visuals and immersive gameplay. I love this game to bits it was the first real mmo I played and it's influence is infused in me.",
             "Image": "images/guildwars2pic.jpg",
@@ -394,6 +395,7 @@
         {
             "Name": "Super Mario Galaxy",
             "Tags": ["Casual"],
+            "Hours": 204,
             "FirstSentence": "Reignited the love for galaxy, stars, and great stories",
             "RemainingDescription": "Travel across stunning planets in <em>Super Mario Galaxy</em>. A revolutionary platformer that brings gravity-defying gameplay to life.",
             "Image": "images/supermariogalaxypic.jpg"
@@ -459,11 +461,11 @@
             "Image": "images/starwarslego.jpg"
         },
         {
-            "Name": "Lego Indiana Jones",
+            "Name": "Lego Indiana Jones 2",
             "Tags": ["Adventure"],
             "Hours": 461,
             "FirstSentence": "A childhood classic with great game design especially to movie details.",
-            "RemainingDescription": "<em>Lego Indiana Jones</em> is an adventure game that allows you to explore the Indian Jones universe in a Lego way.",
+            "RemainingDescription": "<em>Lego Indiana Jones 2</em> is an adventure game that allows you to explore the Indiana Jones universe in a Lego way.",
             "Image": "images/indianalego.jpg"
         },
         {
@@ -501,6 +503,7 @@
         {
             "Name": "TloS: Eternal Night",
             "Tags": ["Adventure", "RPG"],
+            "Hours": 215,
             "FirstSentence": "The dark second entry in the Legend of Spyro trilogy.",
             "RemainingDescription": "<em>The Legend of Spyro: The Eternal Night</em> continues Spyro's journey with new powers and challenges.",
             "Image": "images/tloseternalnight.jpg"
@@ -508,6 +511,7 @@
         {
             "Name": "The Legend of Spyro: Dawn of the Dragon",
             "Tags": ["Adventure", "RPG"],
+            "Hours": 139,
             "FirstSentence": "A co-op fusion enabled conclusion to Spyro's epic trilogy and really well designed.",
             "RemainingDescription": "<em>Dawn of the Dragon</em> introduces free flight and the ability to play as both Spyro and Cynder in realistic fashion.",
             "Image": "images/spyrodawn.jpg"
@@ -515,6 +519,7 @@
         {
             "Name": "Wii Sports",
             "Tags": ["Sports"],
+            "Hours": 168,
             "FirstSentence": "A classic original sports game for the Wii.",
             "RemainingDescription": "<em>Wii Sports</em> includes tennis, bowling, boxing, baseball, and golf, offering family-friendly fun.",
             "Image": "images/wiisports.jpg"
@@ -522,6 +527,7 @@
         {
             "Name": "Fifa 13",
             "Tags": ["Sports", "Competitive"],
+            "Hours": 165,
             "FirstSentence": "A refined entry in EA's long-running soccer franchise and great for competing against my Dad.",
             "RemainingDescription": "<em>Fifa 13</em> enhances ball control, player impact, and competitive play both offline and online with an interesting story mode.",
             "Image": "images/fifa13.jpg"
@@ -529,6 +535,7 @@
         {
             "Name": "Blast Works",
             "Tags": ["Shooter", "Sandbox"],
+            "Hours": 161,
             "FirstSentence": "A shoot-'em-up with extensive creation tools which was fun for creativity but also very weird level wise.",
             "RemainingDescription": "<em>Blast Works</em> lets you build your own ships, enemies, and levels while battling through scrolling stages.",
             "Image": "images/blastworks.jpg"
@@ -543,6 +550,7 @@
         {
             "Name": "MLB2K8",
             "Tags": ["Sports"],
+            "Hours": 130,
             "FirstSentence": "A realistic baseball experience from the 2K series that was fun over ice cream and chaos with my Dad.",
             "RemainingDescription": "<em>MLB 2K8</em> delivers simulation-focused gameplay with updated rosters and mechanics.",
             "Image": "images/mlb2k8.jpg"
@@ -550,6 +558,7 @@
         {
             "Name": "Lego Indiana Jones",
             "Tags": ["Adventure"],
+            "Hours": 104,
             "FirstSentence": "A childhood classic with great game design especially to movie details.",
             "RemainingDescription": "<em>Lego Indiana Jones</em> is an adventure game that allows you to explore the Indiana Jones universe in a Lego way.",
             "Image": "images/indianalegoog.jpg"
@@ -557,6 +566,7 @@
         {
             "Name": "Tron: Evolution",
             "Tags": ["Adventure", "Action"],
+            "Hours": 99,
             "FirstSentence": "A futuristic action-adventure set in the Tron universe very accurate to the movie.",
             "RemainingDescription": "<em>Tron: Evolution</em> bridges the story between the original film and <em>Tron: Legacy</em> with fast-paced combat and parkour.",
             "Image": "images/tronevolution.jpg"
@@ -612,7 +622,7 @@
         {
             "Name": "Boom Blox",
             "Tags": ["Strategy", "Casual"],
-            "Hours": 36,
+            "Hours": 14,
             "FirstSentence": "A puzzle game co-designed with Steven Spielberg and also odd puzzles.",
             "RemainingDescription": "<em>Boom Blox</em> challenges players to knock down block structures using physics and strategy.",
             "Image": "images/boomblox.jpg"

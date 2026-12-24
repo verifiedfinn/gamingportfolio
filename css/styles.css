@@ -1374,3 +1374,11 @@ nav ul li a:hover {
         transition: none;
     }
 }
+
+/* Each button and card on its own layer (computers): a hover no longer makes the browser draw every glowing text around it again. Same look. */
+@media (min-width: 769px) and (hover: hover) {
+    button,
+    .game_types {
+        will-change: transform;
+    }
+}

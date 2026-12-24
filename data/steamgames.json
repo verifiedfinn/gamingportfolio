@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-23T13:30:19.420Z",
+    "updatedAt": "2026-12-24T13:37:43.786Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2294.9,
+            "hours": 2295,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -1242,7 +1242,7 @@
             "recentlyPlayed": false
         },
         "wallpaper engine": {
-            "hours": 16.3,
+            "hours": 16.4,
             "recentlyPlayed": true
         },
         "z1 battle royale": {
@@ -3418,7 +3418,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 31.7,
+            "hours": 32.8,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3442,7 +3442,7 @@
             "recentlyPlayed": false
         },
         "path of exile 2": {
-            "hours": 3.1,
+            "hours": 3.4,
             "recentlyPlayed": true
         },
         "nothing": {
@@ -3631,7 +3631,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2294.9,
+            "Hours": 2295,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3761,7 +3761,7 @@
             "RemainingDescription": "Use stunning live wallpapers on your desktop. Animate your own images to create new wallpapers or import videos/websites and share them on the Steam Workshop!",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/431960/header.jpg",
             "Link": "https://store.steampowered.com/app/431960/",
-            "Hours": 16.3,
+            "Hours": 16.4,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -4199,8 +4199,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "ARC Raiders to wieloosobowa gra przygodowa z elementami ewakuacji, której akcja...",
-            "RemainingDescription": "ARC Raiders to wieloosobowa gra przygodowa z elementami ewakuacji, której akcja dzieje się w przyszłości na śmiertelnie niebezpiecznej Ziemi spustoszonej przez tajemnicze maszyny znane jako ARC.",
+            "FirstSentence": "ARC Raiders is a multiplayer extraction adventure, set in a lethal future earth,...",
+            "RemainingDescription": "ARC Raiders is a multiplayer extraction adventure, set in a lethal future earth, ravaged by a mysterious mechanized threat known as ARC.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/1808500/header.jpg",
             "Link": "https://store.steampowered.com/app/1808500/",
             "Hours": 105.9,
@@ -4255,7 +4255,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 31.7,
+            "Hours": 32.8,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

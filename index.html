@@ -8,6 +8,23 @@
     <title>My Gaming Portfolio</title>
     <link rel="stylesheet" href="css/styles.css">
     <script>history.scrollRestoration = 'manual';</script>
+    <!-- inside finnhorgan.com's Player page the header lies over the top of this frame: keep that much free (?top=, in px) -->
+    <script>
+(function () {
+  if (parent === window) return;
+  var s;
+  function free(px) {
+    if (!(px > 0 && px < 500)) return;
+    s = s || document.head.appendChild(document.createElement('style'));
+    s.textContent = '@media (min-width: 768px) { html { scroll-padding-top: ' + px + 'px; } body { padding-top: ' + px + 'px !important; } }';
+  }
+  var top0 = parseInt(new URLSearchParams(location.search).get('top'), 10);
+  if (!top0) return;
+  free(top0);
+  addEventListener('message', function (e) { if (e.source === parent && e.data && e.data.type === 'pp-top') free(+e.data.px); });
+  parent.postMessage({ type: 'pp-top' }, '*');
+})();
+    </script>
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="js/gsaptitleanimations.js"></script>
     <script>

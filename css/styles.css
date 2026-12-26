@@ -383,7 +383,7 @@ section {
     border: none;
     border-radius: 5px;
     font-size: 1rem;
-    cursor: pointer;
+    cursor: url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.cur') 12 4, url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.png') 12 4, pointer;
     margin-top: 10px;
 }
 
@@ -425,7 +425,7 @@ section {
     width: 70px;
     transform: translateY(300%);
     padding: 5px;
-    cursor: pointer;
+    cursor: url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.cur') 12 4, url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.png') 12 4, pointer;
 }
 
 nav ul li a {
@@ -566,7 +566,7 @@ nav ul li a:hover {
     padding: 10px;
     width: 25%;
     box-sizing: border-box;
-    cursor: pointer;
+    cursor: url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.cur') 12 4, url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.png') 12 4, pointer;
     position: absolute;
     bottom: 0;
     border: none;
@@ -619,7 +619,7 @@ nav ul li a:hover {
     transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
     box-shadow: 0 0 20px #00d9ff, 0 0 40px #00d9ff;
     display: inline-block;
-    cursor: pointer;
+    cursor: url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.cur') 12 4, url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.png') 12 4, pointer;
     font-size: 0.9rem;
     -webkit-font-smoothing: antialiased;
     -webkit-tap-highlight-color: transparent;
@@ -704,7 +704,7 @@ nav ul li a:hover {
     border: 2px solid #00d9ff;
     box-shadow: 0 0 8px rgba(0, 217, 255, 0.35);   /* edit, 22 Dec: was 5px and 10px at full strength */
     transition: box-shadow 0.3s ease-in-out, filter 0.3s ease-in-out;
-    cursor: pointer;
+    cursor: url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.cur') 12 4, url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.png') 12 4, pointer;
     margin-top: 10px;
     -webkit-tap-highlight-color: transparent;
     touch-action: manipulation;
@@ -741,7 +741,7 @@ nav ul li a:hover {
     border: 2px solid #00d9ff;
     border-radius: 5px;
     padding: 10px 15px;
-    cursor: pointer;
+    cursor: url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.cur') 12 4, url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.png') 12 4, pointer;
     transition: box-shadow 0.3s ease-in-out, filter 0.3s ease-in-out;
     box-shadow: 0 0 8px rgba(0, 217, 255, 0.35);   /* edit, 22 Dec: was 5px and 10px at full strength */
     -webkit-tap-highlight-color: transparent;
@@ -938,7 +938,7 @@ nav ul li a:hover {
     border-radius: 50%;
     color: #00d9ff;
     font-size: 0.8rem;
-    cursor: pointer;
+    cursor: url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.cur') 12 4, url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.png') 12 4, pointer;
     padding: 0;
     margin: 0;
     margin-top: -3px;
@@ -985,7 +985,7 @@ nav ul li a:hover {
     font-size: 0.95rem;
     letter-spacing: 0.1em;
     text-align: left;
-    cursor: pointer;
+    cursor: url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.cur') 12 4, url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.png') 12 4, pointer;
     text-transform: uppercase;
     box-shadow: none;
     box-sizing: border-box;
@@ -1041,7 +1041,7 @@ nav ul li a:hover {
         letter-spacing: 0.08em;
         text-transform: uppercase;
         box-shadow: 0 0 15px #00d9ff, 0 0 30px rgba(0,217,255,0.2);
-        cursor: pointer;
+        cursor: url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.cur') 12 4, url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.png') 12 4, pointer;
     }
 
     #controls {
@@ -1231,7 +1231,7 @@ nav ul li a:hover {
         border: none;
         border-radius: 5px;
         color: #fff;
-        cursor: pointer;
+        cursor: url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.cur') 12 4, url('https://cdn.jsdelivr.net/gh/verifiedfinn/site-assets@main/cursors/cursor_wii_48.png') 12 4, pointer;
         box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
     }
 }

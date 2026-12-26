@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-25T13:28:34.125Z",
+    "updatedAt": "2026-12-26T12:46:41.705Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -346,7 +346,7 @@
             "recentlyPlayed": false
         },
         "grim dawn": {
-            "hours": 0.4,
+            "hours": 1.7,
             "recentlyPlayed": true
         },
         "kerbal space program": {
@@ -403,7 +403,7 @@
         },
         "warframe": {
             "hours": 2.7,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "killing floor 2": {
             "hours": 0,
@@ -3422,7 +3422,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 33.8,
+            "hours": 34.8,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3446,7 +3446,7 @@
             "recentlyPlayed": false
         },
         "path of exile 2": {
-            "hours": 7.6,
+            "hours": 7.7,
             "recentlyPlayed": true
         },
         "nothing": {
@@ -4263,7 +4263,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 33.8,
+            "Hours": 34.8,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

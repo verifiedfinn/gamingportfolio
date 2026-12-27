@@ -19,7 +19,7 @@ $(document).ready(function () {
         if (steamData) {
             // Update hours + recently played for existing games
             const hoursMap = steamData.hoursMap || {};
-            // edit, 22 Dec: matched by name, or else by the Steam app number in the game's own link (Steam calls some games by another name)
+            // matched by name, or else by the Steam app number in the game's own link (Steam calls some games by another name)
             const steamApp = g => (/\/app\/(\d+)/.exec(g.Link || "") || [])[1];
             const steamByApp = new Map(steamData.games.map(g => [steamApp(g), { hours: g.Hours, recentlyPlayed: g.RecentlyPlayed }]));
             const hisApps = new Set(gamesData.map(steamApp).filter(Boolean));
@@ -41,7 +41,7 @@ $(document).ready(function () {
         gamesData = shuffleArray(gamesData);
         displayGames();
         initMobilePicker();
-        // edit, 26 Dec 2026: tells finnhorgan.com's Player page that there is something to show
+        // tells finnhorgan.com's Player page that there is something to show
         if (window.parent !== window) document.fonts.ready.then(() => requestAnimationFrame(() => parent.postMessage({ type: "pp-ready" }, "*")));
     }).catch(function() {
         console.error("Failed to load game data.");

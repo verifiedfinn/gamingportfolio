@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function () {
-    // edit, 26 Dec 2026: inside finnhorgan.com the page itself fades in, so the title and text stand still there; only the colour runs
+    // inside finnhorgan.com the page itself fades in, so the title and text stand still there; only the colour runs
     if (window.parent !== window) return startColorRipple();
 
     // Initial drop-in animation for the title (from the bottom)

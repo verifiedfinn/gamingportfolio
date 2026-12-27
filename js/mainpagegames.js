@@ -41,6 +41,8 @@ $(document).ready(function () {
         gamesData = shuffleArray(gamesData);
         displayGames();
         initMobilePicker();
+        // edit, 26 Dec 2026: tells finnhorgan.com's Player page that there is something to show
+        if (window.parent !== window) document.fonts.ready.then(() => requestAnimationFrame(() => parent.postMessage({ type: "pp-ready" }, "*")));
     }).catch(function() {
         console.error("Failed to load game data.");
     });

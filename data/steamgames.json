@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-26T12:46:41.705Z",
+    "updatedAt": "2026-12-27T12:57:47.969Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -346,7 +346,7 @@
             "recentlyPlayed": false
         },
         "grim dawn": {
-            "hours": 1.7,
+            "hours": 2,
             "recentlyPlayed": true
         },
         "kerbal space program": {
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2295,
+            "hours": 2295.6,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -1242,7 +1242,7 @@
             "recentlyPlayed": false
         },
         "wallpaper engine": {
-            "hours": 16.4,
+            "hours": 16.8,
             "recentlyPlayed": true
         },
         "z1 battle royale": {
@@ -3422,7 +3422,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 34.8,
+            "hours": 35.6,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3639,7 +3639,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2295,
+            "Hours": 2295.6,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3769,7 +3769,7 @@
             "RemainingDescription": "Use stunning live wallpapers on your desktop. Animate your own images to create new wallpapers or import videos/websites and share them on the Steam Workshop!",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/431960/header.jpg",
             "Link": "https://store.steampowered.com/app/431960/",
-            "Hours": 16.4,
+            "Hours": 16.8,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -4263,7 +4263,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 34.8,
+            "Hours": 35.6,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

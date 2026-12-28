@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-27T12:57:47.969Z",
+    "updatedAt": "2026-12-28T16:08:56.405Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2295.6,
+            "hours": 2297.1,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -3170,8 +3170,8 @@
             "recentlyPlayed": false
         },
         "tape to tape": {
-            "hours": 2,
-            "recentlyPlayed": false
+            "hours": 4.5,
+            "recentlyPlayed": true
         },
         "god of war": {
             "hours": 0.3,
@@ -3318,7 +3318,7 @@
             "recentlyPlayed": false
         },
         "lego® party!": {
-            "hours": 4.3,
+            "hours": 5.4,
             "recentlyPlayed": true
         },
         "octopath traveler ii": {
@@ -3422,7 +3422,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 35.6,
+            "hours": 35.7,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3639,7 +3639,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2295.6,
+            "Hours": 2297.1,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -4263,7 +4263,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/2486820/header.jpg",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 35.6,
+            "Hours": 35.7,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-29T14:50:46.138Z",
+    "updatedAt": "2026-12-30T13:58:28.920Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -346,7 +346,7 @@
             "recentlyPlayed": false
         },
         "grim dawn": {
-            "hours": 3,
+            "hours": 3.3,
             "recentlyPlayed": true
         },
         "kerbal space program": {
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2297.1,
+            "hours": 2299.2,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -3446,7 +3446,7 @@
             "recentlyPlayed": false
         },
         "path of exile 2": {
-            "hours": 7.9,
+            "hours": 8.7,
             "recentlyPlayed": true
         },
         "nothing": {
@@ -3483,7 +3483,7 @@
         },
         "voiceattack 2": {
             "hours": 0,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "unplagued": {
             "hours": 0,
@@ -3506,8 +3506,8 @@
             "recentlyPlayed": false
         },
         "crimson desert enhanced": {
-            "hours": 0,
-            "recentlyPlayed": false
+            "hours": 0.6,
+            "recentlyPlayed": true
         },
         "peak": {
             "hours": 6.4,
@@ -3639,7 +3639,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2297.1,
+            "Hours": 2299.2,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3830,8 +3830,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "SYNTHETIK es un tirador astuto e implacable en un mundo gobernado por máquinas....",
-            "RemainingDescription": "SYNTHETIK es un tirador astuto e implacable en un mundo gobernado por máquinas. Batalla de piso en piso, derrota a las fuerzas robóticas implacables, experimenta el siguiente nivel en el juego de pistola y da forma a tu propia experiencia experimentando con potentes elementos y modificadores.",
+            "FirstSentence": "SYNTHETIK is an unforgiving tactical shooter rogue-lite where freedom and experi...",
+            "RemainingDescription": "SYNTHETIK is an unforgiving tactical shooter rogue-lite where freedom and experimentation is key. Fight in a world overrun by the Machine Legion and their Gods. Experience the next level in gun-play and dive into unparalleled build options and Android upgrades. Can you defeat the Heart of Armageddon?",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/528230/header.jpg",
             "Link": "https://store.steampowered.com/app/528230/",
             "Hours": 20.8,
@@ -3843,8 +3843,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Deep Rock Galactic es un FPS cooperativo para 1 a 4 jugadores. Juega con unos fo...",
-            "RemainingDescription": "Deep Rock Galactic es un FPS cooperativo para 1 a 4 jugadores. Juega con unos fornidos enanos espaciales en entornos 100 % destructibles, formados por cuevas generadas proceduralmente e interminables hordas de monstruos alienígenas.",
+            "FirstSentence": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, pro...",
+            "RemainingDescription": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/548430/header.jpg",
             "Link": "https://store.steampowered.com/app/548430/",
             "Hours": 12.7,
@@ -3947,8 +3947,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Age of Empires II: Definitive Edition incluye &quot;Los últimos khanes&quot;, qu...",
-            "RemainingDescription": "Age of Empires II: Definitive Edition incluye &quot;Los últimos khanes&quot;, que incorpora 3 campañas y 4 civilizaciones nuevas. Las frecuentes actualizaciones contienen eventos, contenido adicional, nuevos modos de juego (¡como el reciente modo cooperativo!) y funciones mejoradas.",
+            "FirstSentence": "42 Civilizations, 229 Campaign Missions, Singleplayer, Co-Op, Multiplayer, In-Ga...",
+            "RemainingDescription": "42 Civilizations, 229 Campaign Missions, Singleplayer, Co-Op, Multiplayer, In-Game Editor, Mods, Cross-play...It is good to be the king.",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/813780/header.jpg",
             "Link": "https://store.steampowered.com/app/813780/",
             "Hours": 46.6,
@@ -4090,8 +4090,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Sea of Thieves ist ein erfolgreiches Piratenabenteuer, das das typische Piratene...",
-            "RemainingDescription": "Sea of Thieves ist ein erfolgreiches Piratenabenteuer, das das typische Piratenerlebnis mit dem Plündern verlorener Schätze, intensiven Kämpfen, dem Besiegen von Seeungeheuern und vielem mehr bietet. Tauche ein mit dieser überarbeiteten Ausgabe des Spiels, die Zugang zu digitalen Bonusmedien enthält",
+            "FirstSentence": "『Sea of Thieves』は大ヒット海賊アドベンチャー ゲームで、失われた秘宝の略奪、激しい戦闘、海の怪物の討伐など、「海賊」と聞いて期待するあらゆること...",
+            "RemainingDescription": "『Sea of Thieves』は大ヒット海賊アドベンチャー ゲームで、失われた秘宝の略奪、激しい戦闘、海の怪物の討伐など、「海賊」と聞いて期待するあらゆることを体験できます。この『Sea of Thieves』の改訂版 (デジタル ボーナス メディアへのアクセス付き) で、海賊の世界に飛び込みましょう。",
             "Image": "https://cdn.akamai.steamstatic.com/steam/apps/1172620/header.jpg",
             "Link": "https://store.steampowered.com/app/1172620/",
             "Hours": 149.3,

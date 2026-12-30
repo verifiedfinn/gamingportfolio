@@ -28,7 +28,7 @@ export default async function handler(req, res) {
                     hours: Math.round(game.playtime_forever / 60 * 10) / 10,
                     shortDescription: details?.short_description || '',
                     description: details?.short_description || '',
-                    image: `https://cdn.akamai.steamstatic.com/steam/apps/${game.appid}/header.jpg`,
+                    image: details?.header_image || `https://cdn.akamai.steamstatic.com/steam/apps/${game.appid}/header.jpg`,
                     link: `https://store.steampowered.com/app/${game.appid}/`
                 };
             } catch {

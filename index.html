@@ -307,7 +307,7 @@
     <div id="mobile-nav-header">
         <a href="https://www.finnhorgan.com" id="fh-logo-link">
             <img id="fh-logo-img"
-                src="https://static.wixstatic.com/media/b00180_9e8a31f645784bc4b1de0985628e510f~mv2.png"
+                src="images/fh-logo-off.png"
                 alt="FH"
                 onerror="this.style.display='none';document.getElementById('fh-logo-fallback').style.display='block'">
             <span id="fh-logo-fallback" style="display:none;color:#00d9ff;font-family:'Courier New',monospace;font-size:1.1rem;font-weight:bold;letter-spacing:-1px;">FH</span>
@@ -445,8 +445,8 @@
     <script>
     if (window.innerWidth <= 768) {
 
-    const LOGO_OFF = 'https://static.wixstatic.com/media/b00180_9e8a31f645784bc4b1de0985628e510f~mv2.png';
-    const LOGO_ON  = 'https://static.wixstatic.com/media/b00180_9c04a8654193489898ea6ae52d0af979~mv2.png';
+    const LOGO_OFF = 'images/fh-logo-off.png';
+    const LOGO_ON  = 'images/fh-logo-on.png';
     const logoImg  = document.getElementById('fh-logo-img');
     if (logoImg) {
         logoImg.addEventListener('touchstart', () => logoImg.src = LOGO_ON, { passive: true });

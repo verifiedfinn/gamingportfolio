@@ -5,13 +5,17 @@ $(document).ready(function () {
     let cardObserverInstance = null;
     let cardListenerAbort = null;
 
+    // tells finnhorgan.com's Player page how far the loading is (0 to 1)
+    let steps = 1;
+    const step = r => { steps++; if (window.parent !== window) parent.postMessage({ type: "pp-progress", done: steps / 4 }, "*"); return r; };
+
     // Load both JSONs in parallel, merge, then render
     const steamPromise = fetch("data/steamgames.json")
         .then(r => r.ok ? r.json() : null)
-        .catch(() => null);
+        .catch(() => null).then(step);
 
     Promise.all([
-        $.getJSON("data/gameinfo.json"),
+        $.getJSON("data/gameinfo.json").then(step),
         steamPromise
     ]).then(function([gameinfo, steamData]) {
         gamesData = gameinfo.games;

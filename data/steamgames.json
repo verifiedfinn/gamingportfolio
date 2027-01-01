@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-31T14:13:51.141Z",
+    "updatedAt": "2027-01-01T14:47:43.695Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -2311,7 +2311,7 @@
         },
         "noita": {
             "hours": 45.6,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "xcom: chimera squad": {
             "hours": 0,
@@ -3191,7 +3191,7 @@
         },
         "core keeper": {
             "hours": 7.7,
-            "recentlyPlayed": true
+            "recentlyPlayed": false
         },
         "palworld": {
             "hours": 83.9,
@@ -3422,7 +3422,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 36.4,
+            "hours": 36.7,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3965,7 +3965,7 @@
             "Image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881100/header.jpg?t=1675987871",
             "Link": "https://store.steampowered.com/app/881100/",
             "Hours": 45.6,
-            "RecentlyPlayed": true,
+            "RecentlyPlayed": false,
             "SteamAutoAdded": true
         },
         {
@@ -4263,7 +4263,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/e7b86da4d077e016da7f888bb1618a9fce2159be/header_alt_assets_22.jpg?t=1797974667",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 36.4,
+            "Hours": 36.7,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },

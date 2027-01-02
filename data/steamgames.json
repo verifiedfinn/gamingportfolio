@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2027-01-01T14:47:43.695Z",
+    "updatedAt": "2027-01-02T13:25:15.531Z",
     "hoursMap": {
         "140": {
             "hours": 2.9,
@@ -530,7 +530,7 @@
             "recentlyPlayed": false
         },
         "rocket league": {
-            "hours": 2300,
+            "hours": 2303,
             "recentlyPlayed": true
         },
         "a hat in time": {
@@ -3422,7 +3422,7 @@
             "recentlyPlayed": false
         },
         "sonic racing: crossworlds": {
-            "hours": 36.7,
+            "hours": 37.6,
             "recentlyPlayed": true
         },
         "horizon zero dawn™ remastered": {
@@ -3446,7 +3446,7 @@
             "recentlyPlayed": false
         },
         "path of exile 2": {
-            "hours": 11.8,
+            "hours": 12.3,
             "recentlyPlayed": true
         },
         "nothing": {
@@ -3470,6 +3470,10 @@
             "recentlyPlayed": false
         },
         "slay the spire 2": {
+            "hours": 0,
+            "recentlyPlayed": false
+        },
+        "over the hill": {
             "hours": 0,
             "recentlyPlayed": false
         },
@@ -3557,8 +3561,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "For over two decades, Counter-Strike has offered an elite competitive experience...",
-            "RemainingDescription": "For over two decades, Counter-Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter-Strike 2.",
+            "FirstSentence": "Более двух десятилетий Counter-Strike служит примером первоклассной соревновател...",
+            "RemainingDescription": "Более двух десятилетий Counter-Strike служит примером первоклассной соревновательной игры, путь развития которой определяют миллионы игроков со всего мира. Теперь пришло время нового этапа — Counter-Strike 2.",
             "Image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
             "Link": "https://store.steampowered.com/app/730/",
             "Hours": 3845.3,
@@ -3639,7 +3643,7 @@
             "RemainingDescription": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and...",
             "Image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/d56cf9d01073d893677fb9e7e257b79fd7939ee3/header.jpg?t=1797529800",
             "Link": "https://store.steampowered.com/app/252950/",
-            "Hours": 2300,
+            "Hours": 2303,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -3856,8 +3860,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Dead Cells is a roguelite, metroidvania inspired, action-platformer. You'll expl...",
-            "RemainingDescription": "Dead Cells is a roguelite, metroidvania inspired, action-platformer. You'll explore a sprawling, ever-changing castle... assuming you’re able to fight your way past its keepers in 2D souls-lite combat. No checkpoints. Kill, die, learn, repeat.",
+            "FirstSentence": "Dead Cells ist ein von Metroidvania inspiriertes Roguelite Action-Jump ’n Run. D...",
+            "RemainingDescription": "Dead Cells ist ein von Metroidvania inspiriertes Roguelite Action-Jump ’n Run. Du erkundest ein weitläufiges Schloss, das sich stets verändert. Töten, sterben, aus Fehlern lernen... und wieder von vorn.",
             "Image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1796953849",
             "Link": "https://store.steampowered.com/app/588650/",
             "Hours": 43.8,
@@ -4194,8 +4198,8 @@
             "Tags": [
                 "Steam"
             ],
-            "FirstSentence": "Mow down thousands of night creatures and survive until dawn! Vampire Survivors...",
-            "RemainingDescription": "Mow down thousands of night creatures and survive until dawn! Vampire Survivors is a gothic horror casual game with rogue-lite elements, where your choices can allow you to quickly snowball against the hundreds of monsters that get thrown at you. Be the bullet hell!",
+            "FirstSentence": "¡Aniquila a miles de criaturas de la noche y sobrevive hasta el amanecer! Vampir...",
+            "RemainingDescription": "¡Aniquila a miles de criaturas de la noche y sobrevive hasta el amanecer! Vampire Survivors es un juego casual de terror gótico con elementos «roguelite» donde tus decisiones te permitirán aumentar tu poder exponencialmente mientras luchas contra cientos de monstruos.",
             "Image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1797451797",
             "Link": "https://store.steampowered.com/app/1794680/",
             "Hours": 13.5,
@@ -4263,7 +4267,7 @@
             "RemainingDescription": "Race across land, sea, air, space, and time in Sonic Racing: CrossWorlds! Warp through Travel Rings into new dimensions where something new awaits around every twist and turn.",
             "Image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/e7b86da4d077e016da7f888bb1618a9fce2159be/header_alt_assets_22.jpg?t=1797974667",
             "Link": "https://store.steampowered.com/app/2486820/",
-            "Hours": 36.7,
+            "Hours": 37.6,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
@@ -4276,7 +4280,7 @@
             "RemainingDescription": "Path of Exile 2 is a next generation Action RPG from Grinding Gear Games, featuring co-op for up to six players. Set years after the original Path of Exile, you will return to the dark world of Wraeclast and seek to end the corruption that is spreading.",
             "Image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797984923",
             "Link": "https://store.steampowered.com/app/2694490/",
-            "Hours": 11.8,
+            "Hours": 12.3,
             "RecentlyPlayed": true,
             "SteamAutoAdded": true
         },
